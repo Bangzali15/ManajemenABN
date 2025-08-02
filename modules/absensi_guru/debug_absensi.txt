@@ -1,0 +1,539 @@
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6, User ID: 2
+Jadwal: 07:00 - 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'jadwal_masuk' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6, User ID: 2
+Jadwal: 07:00 - 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'jadwal_masuk' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6, User ID: 2
+Jadwal: 07:00 - 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'jadwal_masuk' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6, User ID: 2
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 1
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 1
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+KELUAR SUCCESS: Guru ID 1
+KELUAR SUCCESS: Guru ID 1
+KELUAR SUCCESS: Guru ID 1
+KELUAR SUCCESS: Guru ID 1
+KELUAR SUCCESS: Guru ID 1
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 1
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 3
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_masuk] => 07:00
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal: 07:00 - 15:00 (akan diabaikan karena kolom tidak ada)
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-01
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 3
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [waktu_keluar] => 15:00
+)
+
+Guru ID: 3
+Waktu keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [waktu_keluar] => 10:00
+)
+
+Guru ID: 3
+Waktu keluar: 10:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 5
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 8
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 8
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 3
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 09:00
+)
+
+Guru ID: 5
+Jadwal keluar: 09:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 1
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list'
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 14:00
+)
+
+Guru ID: 6
+Jadwal keluar: 14:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 7
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+Foto berhasil disimpan: assets/images/absensi/absensi_6_2025-08-02_12-27-30.jpg
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 6
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+Foto berhasil disimpan: assets/images/absensi/absensi_9_2025-08-02_12-34-29.jpg
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 9
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+Foto berhasil disimpan: assets/images/absensi/absensi_10_2025-08-02_18-54-29.jpg
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 10
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+Foto berhasil disimpan: assets/images/absensi/absensi_9_2025-08-02_21-00-03.jpg
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00:00
+)
+
+Guru ID: 9
+Jadwal keluar: 15:00:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan
+Foto berhasil disimpan: assets/images/absensi/absensi_10_2025-08-02_22-02-09.jpg
+POST Data: Array
+(
+    [action] => absen_masuk
+    [jadwal_keluar] => 15:00
+)
+
+Guru ID: 10
+Jadwal keluar: 15:00
+Using date: 2025-08-02
+SUCCESS: Data berhasil disimpan

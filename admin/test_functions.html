@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Functions</title>
+</head>
+<body>
+    <h1>Test JavaScript Functions</h1>
+    
+    <button onclick="checkAndDeleteAdmin(1, 'Test Admin')">Test checkAndDeleteAdmin</button>
+    <button onclick="deleteAdmin(1, 'Test Admin')">Test deleteAdmin</button>
+    <button onclick="toggleDropdown()">Test toggleDropdown</button>
+    <button onclick="logout()">Test logout</button>
+    
+    <div id="userDropdown">
+        <div id="dropdownContent" style="display: none;">Dropdown Content</div>
+    </div>
+
+    <script>
+        // Global functions - defined first
+        function checkAndDeleteAdmin(adminId, adminName) {
+            console.log('checkAndDeleteAdmin called with:', adminId, adminName);
+            alert('checkAndDeleteAdmin function works!');
+        }
+
+        function deleteAdmin(adminId, adminName) {
+            console.log('deleteAdmin called with:', adminId, adminName);
+            alert('deleteAdmin function works!');
+        }
+
+        function toggleDropdown() {
+            console.log('toggleDropdown called');
+            const content = document.getElementById('dropdownContent');
+            content.style.display = content.style.display === 'none' ? 'block' : 'none';
+            alert('toggleDropdown function works!');
+        }
+
+        function logout() {
+            console.log('logout called');
+            alert('logout function works!');
+        }
+    </script>
+</body>
+</html>

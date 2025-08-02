@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug JavaScript Functions</title>
+</head>
+<body>
+    <h1>Debug JavaScript Functions</h1>
+    
+    <p>Open browser console (F12) to see results</p>
+    
+    <button onclick="testFunctions()">Test All Functions</button>
+    
+    <script>
+        // Test if functions are defined
+        function testFunctions() {
+            console.log('=== Testing Functions ===');
+            
+            console.log('window.checkAndDeleteAdmin:', typeof window.checkAndDeleteAdmin);
+            console.log('window.deleteAdmin:', typeof window.deleteAdmin);
+            console.log('window.toggleDropdown:', typeof window.toggleDropdown);
+            console.log('window.logout:', typeof window.logout);
+            console.log('window.openModal:', typeof window.openModal);
+            console.log('window.closeModal:', typeof window.closeModal);
+            console.log('window.editAdmin:', typeof window.editAdmin);
+            
+            // Test direct function calls
+            if (typeof checkAndDeleteAdmin === 'function') {
+                console.log('✅ checkAndDeleteAdmin is accessible directly');
+            } else {
+                console.log('❌ checkAndDeleteAdmin is NOT accessible directly');
+            }
+            
+            if (typeof window.checkAndDeleteAdmin === 'function') {
+                console.log('✅ window.checkAndDeleteAdmin is accessible');
+            } else {
+                console.log('❌ window.checkAndDeleteAdmin is NOT accessible');
+            }
+            
+            alert('Check console for results');
+        }
+        
+        // Define functions like in tambah_admin.php
+        window.checkAndDeleteAdmin = function(adminId, adminName) {
+            console.log('checkAndDeleteAdmin called with:', adminId, adminName);
+            return true;
+        };
+
+        window.deleteAdmin = function(adminId, adminName) {
+            console.log('deleteAdmin called with:', adminId, adminName);
+            return true;
+        };
+
+        window.toggleDropdown = function() {
+            console.log('toggleDropdown called');
+            return true;
+        };
+
+        window.logout = function() {
+            console.log('logout called');
+            return true;
+        };
+
+        window.openModal = function() {
+            console.log('openModal called');
+            return true;
+        };
+
+        window.closeModal = function() {
+            console.log('closeModal called');
+            return true;
+        };
+
+        window.editAdmin = function(adminId) {
+            console.log('editAdmin called with:', adminId);
+            return true;
+        };
+        
+        console.log('Functions defined successfully');
+    </script>
+</body>
+</html>
